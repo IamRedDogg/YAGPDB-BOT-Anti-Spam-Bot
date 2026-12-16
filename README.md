@@ -22,7 +22,7 @@ Two lightweight YAGPDB custom commands built for a dedicated **honeypot channel*
 
 ### 2. Configure the Trigger Custom Command (`CC #1`)
 1. Open your server's **YAGPDB Control Panel** → **Core** → **Custom Commands**.
-2. Create a new custom command and paste the contents of `honeypot-trigger.gotmpl`.
+2. Create a new custom command and paste the contents of `YAG Anti Spam Bot.go`.
 3. Set **Trigger Type** to **Regex** with `.*` as the trigger pattern.
 4. Under **Channel/User Role Restrictions**, restrict the command to **only** run in your honeypot channel.
 5. Update the placeholder IDs at the top of the script:
@@ -39,7 +39,7 @@ Two lightweight YAGPDB custom commands built for a dedicated **honeypot channel*
 *(Tip: Add or remove `(hasRoleID ...)` checks inside `$isStaff` to match your server's exact staff role setup.)*
 
 ### 3. Configure the Companion Ban Command (`CC #2`)
-1. Create a second custom command in **YAGPDB** (`ban-handler.gotmpl`).
+1. Create a second custom command in **YAGPDB** (`ban-handler.go`).
 2. Set **Trigger Type** to **None** so members cannot trigger it directly in chat.
 3. Confirm its Custom Command ID matches `$banCCID` in `CC #1` (defaults to `2` on a fresh server with no prior custom commands).
 
