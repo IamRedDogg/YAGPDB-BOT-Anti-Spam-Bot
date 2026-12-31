@@ -31,7 +31,7 @@ Two lightweight YAGPDB custom commands built for a dedicated **honeypot channel*
 | :--- | :--- | :--- |
 | `$modRoleID` | `11111111111111111` | Moderator role ID (exempt from trigger) |
 | `$cmRoleID` | `22222222222222222` | Community Manager role ID (exempt) |
-| `$adminRoleID` | `33333333333333333` | Second-in-Command / Lead role ID (exempt) |
+| `$adminRoleID` | `33333333333333333` | Lead role ID (exempt) |
 | `$logChannelID` | `55555555555555555` | Staff channel ID where ban log embeds are sent |
 | `$banCCID` | `2` | Custom Command ID of your companion ban script |
 
