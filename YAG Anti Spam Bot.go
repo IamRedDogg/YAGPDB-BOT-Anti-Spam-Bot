@@ -12,7 +12,7 @@
 {{$banCCID := 2}}                       {{/* ID of the companion ban custom command */}}
 
 {{/* Check if the sender has any of the exempt staff roles */}}
-{{$isStaff := or (hasRoleID $modRoleID) (hasRoleID $cmRoleID) (hasRoleID $sicRoleID) (hasRoleID $liaisonRoleID)}}
+{{$isStaff := or (hasRoleID $modRoleID) (hasRoleID $cmRoleID) (hasRoleID $adminRoleID)}}
 
 {{/* Only run on regular users (ignore staff and bots) */}}
 {{ if not (or $isStaff .User.Bot) }}
