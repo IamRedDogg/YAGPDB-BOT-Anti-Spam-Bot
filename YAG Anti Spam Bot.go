@@ -8,9 +8,7 @@
 {{/* --- CONFIGURATION (Replace placeholder IDs with your server's IDs) --- */}}
 {{$modRoleID := 11111111111111111}}     {{/* Moderator role ID (exempt from trigger) */}}
 {{$cmRoleID := 22222222222222222}}      {{/* Community Manager role ID (exempt) */}}
-{{$sicRoleID := 33333333333333333}}     {{/* Second-in-Command / Lead role ID (exempt) */}}
-{{$liaisonRoleID := 44444444444444444}} {{/* Liaison / Staff role ID (exempt) */}}
-{{$logChannelID := 55555555555555555}}  {{/* Channel ID where ban log embeds are sent */}}
+{{$adminRoleID := 33333333333333333}}     {{/* Second-in-Command / Lead role ID (exempt) */}}
 {{$banCCID := 2}}                       {{/* ID of the companion ban custom command */}}
 
 {{/* Check if the sender has any of the exempt staff roles */}}
